@@ -1,13 +1,11 @@
-$("#nav").load("nav.html");
-$("#content").load("dashboard.html");
-
-$(document).on("click", "#nav a", nav);
+$("#content").load("pages/dashboard.html");
 
 function nav(event) {
-    event.preventDefault();
-    $(this).addClass("active");
-    $(this).siblings().removeClass("active");
-
-    const url = $(this).attr("href");
-    $("#content").load(url);
+  event.preventDefault();
+  $(this).attr('aria-current', 'page');
+  $(this).closest("li").siblings().find("a").removeAttr('aria-current');
+  var url = $(this).attr("href");
+  $("#content").load(url);
 }
+
+$(document).on("click", "nav ul li a", nav);

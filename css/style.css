@@ -1,0 +1,103 @@
+.degular-mono-regular {
+    font-family: "degular-mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.degular-mono-italic {
+    font-family: "degular-mono", monospace;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.degular-mono-bold {
+    font-family: "degular-mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.degular-mono-bold-italic {
+    font-family: "degular-mono", monospace;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.degular-variable {
+    font-family: "degular-variable", sans-serif;
+}
+
+.pill {
+    background-color: #E9F5FE;
+    color: #0E74A9;
+    font-family: "degular-mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 16px;
+    padding: 0 4px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    align-self: baseline;
+}
+
+#menu a {
+    border-radius: 16px 0 0 16px;
+    corner-shape: superellipse(1.5);
+    position: relative;
+
+
+    &[aria-current="page"] {
+        background-color: white;
+    }
+
+    &:not([aria-current="page"]):hover {
+        background-color: #E4CCC5;
+    }
+
+    li:not(:first-child) &::before, &::after {
+        content: "";
+        background-color: inherit;
+        height: 8px;
+        width: 8px;
+        display: block;
+        position: absolute;
+        right: 0;
+        corner-shape: superellipse(-1.5);
+    }
+    
+    &::before {
+        top: -8px;
+        border-top-left-radius: 100%;
+        z-index: -1;
+    }
+
+    &::after {
+        bottom: -8px;
+        border-bottom-left-radius: 100%;
+    }
+
+    img {
+        min-width: 16px;
+    }
+}
+
+#content {
+    border-radius: 16px 0 0 16px;
+    corner-shape: superellipse(1.5);
+    position: relative;
+
+    body:has(#menu li:first-child [aria-current="page"]) & {
+        border-top-left-radius: 0;
+    }
+
+    body:has(li:first-child a:not([aria-current="page"]):hover) &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 16px;
+        height: 16px;
+        z-index: -1;
+        background-color: #E4CCC5;
+    }
+}
