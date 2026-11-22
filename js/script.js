@@ -8,4 +8,4 @@ function nav(event) {
   $("#content").load(url);
 }
 
-$(document).on("click", "nav ul li a", nav);
+$(document).on("click", " a", nav);
