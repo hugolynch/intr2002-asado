@@ -1,6 +1,7 @@
 [
   {
     "Title": "Lasagna Bolognese",
+    "Page": "lasagna-bolognese",
     "Attribution": "Adapted from",
     "Name": "Lasagna Bolognese",
     "Author": "Sue Li",
@@ -19,6 +20,7 @@
   },
   {
     "Title": "Flour Tortillas",
+    "Page": "flour-tortillas",
     "Attribution": "Adapted from",
     "Name": "How to Make Flour Tortillas At Home Recipe",
     "Author": "Joshua Bousel",
@@ -37,6 +39,7 @@
   },
   {
     "Title": "Crêpes",
+    "Page": "crepes",
     "Attribution": "By",
     "Name": "",
     "Author": "Hugo Lynch",
@@ -55,6 +58,7 @@
   },
   {
     "Title": "Neapolitan Pizza Dough",
+    "Page": "neapolitan-pizza-dough",
     "Attribution": "By",
     "Name": "",
     "Author": "Hugo Lynch",
@@ -73,6 +77,7 @@
   },
   {
     "Title": "Yogurt",
+    "Page": "yogurt",
     "Attribution": "Adapted from",
     "Name": "How to Make Homemade Yogurt",
     "Author": "Daniel Gritzer",

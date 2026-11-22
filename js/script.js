@@ -1,5 +1,5 @@
 // Page to load by default
-loadPage("pages/recipes.html");
+loadPage("pages/dashboard.html");
 
 function loadPage(url) {
   $("#content").load(url, function () {
@@ -27,12 +27,31 @@ function recipesTable() {
       dataSrc: "",
     },
     columns: [
-      { data: "Title" },
+      {
+        data: "Title",
+        render: function (data, type, row) {
+          if (type !== "display") return data;
+          if (!row.Page) return data;
+          return `<a href="pages/${row.Page}.html">${data}</a>`;
+        },
+      },
       { data: "Author" },
-      { data: "Tags" },
+      {
+        data: "Tags",
+        render: function (data, type) {
+          if (type !== "display") return data;
+
+          return String(data)
+            .split(",")
+            .map((tag) => tag.trim())
+            .filter(Boolean)
+            .map((tag) => `<span class="pill">${tag}</span>`)
+            .join(" ");
+        },
+      },
       { data: "Yield" },
       { data: "Total Time" },
-      { data: "Rating" },
+      { data: "Rating", className: "dt-left" },
     ],
   });
 }
