@@ -1,9 +1,9 @@
-$("#content").load("pages/dashboard.html");
+$("#content").load("pages/recipes.html");
 
 function nav(event) {
   event.preventDefault();
-  $(this).attr('aria-current', 'page');
-  $(this).closest("li").siblings().find("a").removeAttr('aria-current');
+  $(this).attr("aria-current", "page");
+  $(this).closest("li").siblings().find("a").removeAttr("aria-current");
   var url = $(this).attr("href");
   $("#content").load(url);
 }

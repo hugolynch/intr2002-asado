@@ -15,11 +15,11 @@
         <link rel="stylesheet" href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css">
         <script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
     </head>
-  <body class="bg-[#EBDAD5] flex flex-col min-h-screen degular-variable">
-    <div class="p-2">
+  <body class="bg-[#EBDAD5] flex flex-col h-screen degular-variable">
+    <header class="p-2">
         <img src="img/logo.svg" alt="Asado Logo" class="w-24 mx-auto">
-    </div>
-    <div class="flex flex-1">
+    </header>
+    <div class="flex grow-0 shrink-0">
         <nav class="pl-2 flex flex-col justify-between">
             <ul class="flex flex-col gap-2" id="menu">
                 <li><a href="pages/dashboard.html" aria-current="page" class="block p-4">
@@ -53,11 +53,11 @@
                 </a></li>
             </ul>
         </nav>
-        <main class="bg-white w-full p-4" id="content"></main>
+        <main class="bg-white w-full min-h-0 p-4 overflow-y-scroll" id="content"></main>
     </div>
-    <div class="p-2" id="footer">
+    <footer class="p-2">
         <p class="text-center degular-mono-regular">FOOTER</p>
-    </div>
+    </footer>
     <script src="js/script.js"></script>
   </body>
 </html>
