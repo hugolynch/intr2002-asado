@@ -48,6 +48,7 @@
 
     &[aria-current="page"] {
         background-color: white;
+        z-index: 1;
     }
 
     &:not([aria-current="page"]):hover {
@@ -68,7 +69,6 @@
     &::before {
         top: -8px;
         border-top-left-radius: 100%;
-        z-index: -1;
     }
 
     &::after {
