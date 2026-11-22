@@ -16,11 +16,11 @@
         <link href="css/style.css" rel="stylesheet"/>
     </head>
   <body class="bg-[#EBDAD5] flex flex-col h-screen degular-variable">
-    <header class="p-2">
+    <header class="p-2 shrink-0">
         <img src="img/logo.svg" alt="Asado Logo" class="w-24 mx-auto">
     </header>
-    <div class="flex flex-1">
-        <nav class="pl-2 flex flex-col justify-between">
+    <div class="flex flex-1 min-h-0">
+        <nav class="pl-2 flex flex-col justify-between shrink-0">
             <ul class="flex flex-col gap-2" id="menu">
                 <li><a href="pages/dashboard.html" aria-current="page" class="block p-4">
                     <img src="img/icons/icon.svg">
@@ -53,11 +53,13 @@
                 </a></li>
             </ul>
         </nav>
-        <main class="bg-white w-full min-h-0 p-4 overflow-y-scroll" id="content"></main>
+        <div class="flex flex-col flex-1 min-h-0 overflow-y-scroll">
+            <main class="bg-white flex-1 p-4" id="content"></main>
+            <footer class="p-2 shrink-0">
+                <p class="text-center degular-mono-regular">FOOTER</p>
+            </footer>
+        </div>
     </div>
-    <footer class="p-2">
-        <p class="text-center degular-mono-regular">FOOTER</p>
-    </footer>
     <script src="js/script.js"></script>
   </body>
 </html>
