@@ -22,6 +22,7 @@ function nav(event) {
 // Load recipes table
 function recipesTable() {
   new DataTable("#recipes", {
+    pageLength: 25,
     ajax: {
       url: "data.json",
       dataSrc: "",
