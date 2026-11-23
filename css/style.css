@@ -27,6 +27,9 @@
     font-variation-settings: "ital" 0, "opsz" 6, "wght" 400;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
 .pill {
     background-color: #E9F5FE;
@@ -112,8 +115,50 @@
     corner-shape: superellipse(1.5);
 }
 
+.minimap {
+    padding: 12px 0;
+
+    &:hover {
+        div {
+            background-color: #2E2F38;
+        }
+    }
+}
+
 .toolbar {
-    border: 1px solid #F2F3FB;
-    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 4px;
+        border: 1px solid #F2F3FB;
+        border-radius: 16px;
+        width: 32px;
+        height: 32px;
+        background-color: white;
+        corner-shape: superellipse(1.5);
+
+        &:hover {
+            zoom: 1.25;
+            transform-origin: center center;
+            transition: zoom 0.2s ease, transform-origin 0.2s ease;
+        }
+
+        &:active {
+            zoom: 0.9;
+            transform-origin: center center;
+            transition: zoom 0.2s ease, transform-origin 0.2s ease;
+        }
+    }
+}
+
+.hero {
+    border-radius: 48px;
     corner-shape: superellipse(1.5);
+    aspect-ratio: 16/9;
+    width: 100%;
 }

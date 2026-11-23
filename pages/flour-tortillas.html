@@ -1,18 +1,27 @@
 <div class="flex gap-12 px-12 py-12">
     <div class="w-6 shrink-0">
-        <div class="fixed flex flex-col gap-4 w-6 justify-center h-[calc(100vh-168px)]">
-            <div class="bg-[#2E2F38] h-[2px] w-full"></div>
-            <div class="bg-[#C9CAD6] hover:bg-[#2E2F38] h-[2px] w-full"></div>
-            <div class="bg-[#C9CAD6] hover:bg-[#2E2F38] h-[2px] w-full"></div>
-            <div class="bg-[#C9CAD6] hover:bg-[#2E2F38] h-[2px] w-full"></div>
-            <div class="bg-[#C9CAD6] hover:bg-[#2E2F38] h-[2px] w-full"></div>
-            <div class="bg-[#C9CAD6] hover:bg-[#2E2F38] h-[2px] w-full"></div>
+        <div class="fixed top-1/2 -translate-y-1/2 flex flex-col w-6">
+            <a href="#top" class="minimap flex items-center justify-center">
+                <div class="bg-[#C9CAD6] h-[2px] w-full"></div>
+            </a>
+            <a href="#article" class="minimap flex items-center justify-center">
+                <div class="bg-[#C9CAD6] h-[2px] w-full"></div>
+            </a>
+            <a href="#info" class="minimap flex items-center justify-center">
+                <div class="bg-[#C9CAD6] h-[2px] w-full"></div>
+            </a>
+            <a href="#method" class="minimap flex items-center justify-center">
+                <div class="bg-[#C9CAD6] h-[2px] w-full"></div>
+            </a>
+            <a href="#notes" class="minimap flex items-center justify-center">
+                <div class="bg-[#C9CAD6] h-[2px] w-full"></div>
+            </a>
         </div>
     </div>
 
     <div class="flex flex-col gap-12">
         <div class="flex flex-col gap-4 items-center">
-            <h1 class="title text-[32px] font-bold leading-[32px]">Flour Tortillas</h1>
+            <h1 class="title text-[32px] font-bold leading-[32px] scroll-mt-16" id="top">Flour Tortillas</h1>
 
             <div class="attribution flex items-baseline">
                 <span class="font-bold">Adapted from&nbsp;</span>
@@ -36,15 +45,15 @@
             </div>
 
             <div class="flex gap-1">
-                <div class="bg-[#2E2F38] text-[#F2F3FB] button">Jump to Recipe</div>
-                <div class="bg-[#F2F3FB] text-[#2E2F38] button">Read Notes</div>
+                <a href="#method"><div class="bg-[#2E2F38] text-[#F2F3FB] button">Jump to Recipe</div></a>
+                <a href="#notes"><div class="bg-[#F2F3FB] text-[#2E2F38] button">Read Notes</div></a>
             </div>
         </div>
 
-        <div class="hero flex-1 w-full bg-gray-200 aspect-[16/9] rounded-xl"></div>
+        <img src="img/photos/tortillas.jpg" alt="Flour Tortillas" class="hero">
 
         <div class="flex flex-col gap-4">
-            <h2 class="text-2xl">Article</h2>
+            <h2 class="text-2xl scroll-mt-8" id="article">Article</h2>
             <p>I've spent a lot of time in Texas, and it has left me with a deep love for flour tortillas. I'm very particular about them: I don't just want the very best flour tortillas, I want the right ones for the job. In my eyes, there are two overarching categories, and which one you use depends on what they're being served with. For example, when eating the tortillas with grilled meats and seafood, I want the thin and ultra-tender ones that are so fat-laden that you can practically see through them, like oil-stained paper (for that style of tortilla, check out my recipe here). On the other hand, when eating the tortillas with melted cheese or fluffy eggs, I prefer thicker, softer, chewier ones. That's the recipe I decided to perfect on this go-round.</p>
             <p>In my experience, this style of tortilla—thick, soft, and with a bready chew—is the most common across Texas, served at almost all the fast-food taco joints. It's almost always the tortilla of choice for breakfast tacos, quesadillas, and more. Compared to the thin, lard-enriched ones I've written about before, this style of chewy tortillas is more similar to the flour tortillas sold at most supermarkets, except that's selling them way too short, since most supermarket ones are terrible versions of the real deal.</p>
             <p>To start my testing, I began by looking at a a recipe from Lisa Fain's Homesick Texan, which has always been a great source of Tex-Mex recipes. Hers is interesting in that she trades the traditional lard for vegetable oil, water for milk, and uses baking powder for leavening. To test her innovations, I whipped up a batch of her tortillas alongside a batch that used the more common lard and water, and no baking powder.</p>
@@ -54,6 +63,28 @@
             <p>The Homesick Texan recipe (with milk, vegetable oil, and baking powder) had the most bready, chewy texture, but it was a little bland and also not as soft as I was hoping. The tortillas made in the more traditional manner (with lard, water, and no baking powder) had the best flavor and tenderness, but lacked the thickness and chewiness I was looking for.</p>
         </div>
 
+        <div class="flex flex-col gap-4">
+            <h2 class="text-2xl scroll-mt-8" id="info">Recipe Info</h2>
+            <div class="flex gap-4">
+                <div class="flex flex-col flex-1 gap-1 bg-[#F2F3FB] p-2 rounded-xl">
+                    <div class="text-sm text-[#8C8E98] font-bold">Yield</div>
+                    <div>8</div>
+                </div>
+                <div class="flex flex-col flex-1 gap-1 bg-[#F2F3FB] p-2 rounded-xl">
+                    <div class="text-sm text-[#8C8E98] font-bold">Total Time</div>
+                    <div>30 minutes</div>
+                </div>
+                <div class="flex flex-col flex-1 gap-1 bg-[#F2F3FB] p-2 rounded-xl">
+                    <div class="text-sm text-[#8C8E98] font-bold">Equipment</div>
+                    <div>Cast iron skillet</div>
+                </div>
+                <div class="flex flex-col flex-1 gap-1 bg-[#F2F3FB] p-2 rounded-xl">
+                    <div class="text-sm text-[#8C8E98] font-bold">Rating</div>
+                    <div>4.5</div>
+                </div>
+            </div>
+
+        </div>
 
         <div class="flex gap-12">
             <div class="flex flex-col gap-4 w-fit">
@@ -66,8 +97,9 @@
                     <li class="text-nowrap">6 Tbsp lard or vegetable shortening</li>
                 </ul>
             </div>
+
             <div class="flex flex-col gap-2">
-                <h2 class="text-2xl px-2">Method</h2>
+                <h2 class="text-2xl px-2 scroll-mt-8" id="method">Method</h2>
                 <p class="hover:bg-[#F2F3FB] p-2 rounded">Mix flour, baking powder, and salt in a bowl</p>
                 <p class="hover:bg-[#F2F3FB] p-2 rounded">Rub lard into flour mixture using your fingertips until mixture resembles coarse crumbs</p>
                 <p class="hover:bg-[#F2F3FB] p-2 rounded">Add water and work dough until combined. Knead until smooth (~1 minute)</p>
@@ -81,7 +113,7 @@
         </div>
 
         <div class="flex flex-col gap-4">
-            <h2 class="text-2xl">Notes</h2>
+            <h2 class="text-2xl scroll-mt-8" id="notes">Notes</h2>
             <div>
                 <div class="flex items-baseline gap-1">
                     <span class="pill">@hugolynch</span>
@@ -105,18 +137,18 @@
         </div>
     </div>
 
-    <div class="w-6 shrink-0">
-        <div class="fixed flex flex-col gap-1 w-6 justify-center h-[calc(100vh-168px)]">
-            <div class="toolbar align-center">
-                <div><img src="img/icons/edit.svg" alt="Edit" class="w-6 h-6"></div>
-                <div><img src="img/icons/history.svg" alt="History" class="w-6 h-6"></div>
-                <div><img src="img/icons/fork.svg" alt="Fork" class="w-6 h-6"></div>
-                <div><img src="img/icons/share.svg" alt="Share" class="w-6 h-6"></div>
-                <div><img src="img/icons/print.svg" alt="Print" class="w-6 h-6"></div>
-                <div><img src="img/icons/focus.svg" alt="Focus" class="w-6 h-6"></div>
-                <div><img src="img/icons/notes.svg" alt="Notes" class="w-6 h-6"></div>
-                <div><img src="img/icons/links.svg" alt="Links" class="w-6 h-6"></div>
-                <div><img src="img/icons/settings.svg" alt="Settings" class="w-6 h-6"></div>
+    <div class="w-8 shrink-0 bg-green-200">
+        <div class="fixed top-1/2 -translate-y-1/2 flex flex-col items-center">
+            <div class="toolbar flex flex-col items-center">
+                <div><img src="img/icons/edit.svg" alt="Edit"></div>
+                <div><img src="img/icons/history.svg" alt="History"></div>
+                <div><img src="img/icons/fork.svg" alt="Fork"></div>
+                <div><img src="img/icons/share.svg" alt="Share"></div>
+                <div><img src="img/icons/print.svg" alt="Print"></div>
+                <div><img src="img/icons/focus.svg" alt="Focus"></div>
+                <div><img src="img/icons/notes.svg" alt="Notes"></div>
+                <div><img src="img/icons/links.svg" alt="Links"></div>
+                <div><img src="img/icons/settings.svg" alt="Settings"></div>
             </div>
         </div>
     </div>
