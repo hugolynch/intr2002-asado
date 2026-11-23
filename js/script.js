@@ -6,6 +6,9 @@ function loadPage(url) {
     if (url === "pages/recipes.html") {
       recipesTable();
     }
+    $("#back").toggleClass("hidden", url !== "pages/flour-tortillas.html");
+
+    $("#content").parent()[0].scrollTop = 0;
   });
 }
 
@@ -15,7 +18,7 @@ $(document).on("click", " a", nav);
 function nav(event) {
   const href = $(this).attr("href") || "";
 
-  // In-page anchors (#method, etc.) — don't treat as page loads
+  // In-page anchors (e.g. #method) are not treated as page loads
   if (href.startsWith("#")) {
     event.preventDefault();
     const target = document.querySelector(href);
