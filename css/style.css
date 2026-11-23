@@ -128,30 +128,39 @@ html {
 .toolbar {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 4px;
 
-    div {
+    > div {
         display: flex;
         align-items: center;
         justify-content: center;
+        flex-shrink: 0;
+        width: 32px;
+        height: 32px;
         padding: 4px;
         border: 1px solid #F2F3FB;
         border-radius: 16px;
-        width: 32px;
-        height: 32px;
         background-color: white;
         corner-shape: superellipse(1.5);
+        transform: scale(1);
+        transform-origin: center center;
+        transition: transform 0.2s ease;
+        will-change: transform;
 
         &:hover {
-            zoom: 1.25;
-            transform-origin: center center;
-            transition: zoom 0.2s ease, transform-origin 0.2s ease;
+            transform: scale(1.25);
+            z-index: 1;
         }
 
         &:active {
-            zoom: 0.9;
-            transform-origin: center center;
-            transition: zoom 0.2s ease, transform-origin 0.2s ease;
+            transform: scale(0.9);
+        }
+
+        img {
+            display: block;
+            width: 16px;
+            height: 16px;
         }
     }
 }
