@@ -1,5 +1,5 @@
 // Page to load by default
-loadPage("pages/dashboard.html");
+loadPage("pages/flour-tortillas.html");
 
 function loadPage(url) {
   $("#content").load(url, function () {
@@ -17,16 +17,16 @@ $(document).on("click", " a", nav);
 
 function nav(event) {
   const href = $(this).attr("href") || "";
+  
+  event.preventDefault();
 
   // In-page anchors (e.g. #method) are not treated as page loads
   if (href.startsWith("#")) {
-    event.preventDefault();
     const target = document.querySelector(href);
     if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     return;
   }
 
-  event.preventDefault();
   $(this).attr("aria-current", "page");
   $(this).closest("li").siblings().find("a").removeAttr("aria-current");
   loadPage(href);

@@ -24,7 +24,8 @@
 
 .degular-variable {
     font-family: "degular-variable", sans-serif;
-    font-variation-settings: "ital" 0, "opsz" 6, "wght" 400;
+    font-variation-settings: "ital" 0, "opsz" 6;
+    font-weight: 400;
 }
 
 html {
@@ -131,26 +132,24 @@ html {
     align-items: center;
     gap: 4px;
 
-    > div {
+    div {
         display: flex;
         align-items: center;
         justify-content: center;
         flex-shrink: 0;
         width: 32px;
         height: 32px;
-        padding: 4px;
+        padding: 8px;
         border: 1px solid #F2F3FB;
         border-radius: 16px;
         background-color: white;
         corner-shape: superellipse(1.5);
         transform: scale(1);
         transform-origin: center center;
-        transition: transform 0.2s ease;
-        will-change: transform;
+        transition: height 0.2s ease, width 0.2s ease;
 
         &:hover {
             transform: scale(1.25);
-            z-index: 1;
         }
 
         &:active {
@@ -159,8 +158,8 @@ html {
 
         img {
             display: block;
-            width: 16px;
-            height: 16px;
+            width: 100%;
+            height: 100%;
         }
     }
 }
