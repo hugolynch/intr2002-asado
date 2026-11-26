@@ -1,5 +1,5 @@
 // Page to load by default
-loadPage("pages/flour-tortillas.html");
+loadPage("pages/dashboard.html");
 
 function loadPage(url) {
   $("#content").load(url, function () {

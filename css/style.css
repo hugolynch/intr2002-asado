@@ -52,7 +52,6 @@ html {
     corner-shape: superellipse(1.5);
     position: relative;
 
-
     &[aria-current="page"] {
         background-color: white;
         z-index: 1;
@@ -89,7 +88,7 @@ html {
 }
 
 #content {
-    border-radius: 16px 0 0 16px;
+    border-radius: 16px;
     corner-shape: superellipse(1.5);
     position: relative;
 
@@ -169,4 +168,63 @@ html {
     corner-shape: superellipse(1.5);
     aspect-ratio: 16/9;
     width: 100%;
+}
+
+@media (max-width: 1023px) {    
+    nav {
+        padding: 0;
+    }
+
+    #back {
+        margin-left: 36px;
+    }
+
+    #menu {
+        padding: 0 48px;
+        display: flex;
+        width: 100%;
+
+        li {
+            flex: 1;
+        }
+
+        a {
+            border-radius: 16px 16px 0 0;
+            display: flex;
+            justify-content: center;
+
+            &::before,
+            &::after {
+                content: "";
+                background-color: inherit;
+                height: 8px;
+                width: 8px;
+                display: block;
+                position: absolute;
+                corner-shape: superellipse(-1.5);
+                right: auto;
+                top: auto;
+                bottom: 0;
+            }
+
+            &::before {
+                left: -8px;
+                border-top-left-radius: 100%;
+            }
+
+            &::after {
+                right: -8px;
+                border-bottom-left-radius: 0;
+                border-top-right-radius: 100%;
+            }
+        }
+    }
+
+    body:has(#menu li:first-child [aria-current="page"]) #content {
+        border-top-left-radius: 16px;
+    }
+
+    body:has(li:first-child a:not([aria-current="page"]):hover) #content::before {
+        content: none;
+    }
 }

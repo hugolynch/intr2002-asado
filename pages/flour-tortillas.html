@@ -1,5 +1,5 @@
 <div class="flex gap-12 px-12 py-12">
-    <div class="w-6 shrink-0">
+    <div class="w-6 shrink-0 md:block hidden">
         <div class="fixed top-1/2 -translate-y-1/2 flex flex-col w-6">
             <a href="#top" class="minimap flex items-center justify-center">
                 <div class="bg-[#C9CAD6] h-[2px] w-full"></div>
@@ -44,8 +44,8 @@
             </div>
 
             <div class="flex gap-1">
-                <a href="#method"><div class="bg-[#2E2F38] text-[#F2F3FB] button">Jump to Recipe</div></a>
-                <a href="#notes"><div class="bg-[#F2F3FB] text-[#2E2F38] button">Read Notes</div></a>
+                <a href="#method"><div class="bg-[#2E2F38] text-[#F2F3FB] button">Jump to Recipe ↓</div></a>
+                <a href="#notes"><div class="bg-[#F2F3FB] text-[#2E2F38] button">Read Notes ↓</div></a>
             </div>
         </div>
 
@@ -85,15 +85,15 @@
 
         </div>
 
-        <div class="flex gap-12">
-            <div class="flex flex-col gap-4 w-fit">
+        <div class="flex md:flex-row flex-col gap-12">
+            <div class="flex flex-col gap-4">
                 <h2 class="text-2xl">Ingredients</h2>
                 <ul>
-                    <li class="text-nowrap">500 g bread flour, sifted</li>
-                    <li class="text-nowrap">500 g water (~45°C)</li>
-                    <li class="text-nowrap">1 tsp kosher salt</li>
-                    <li class="text-nowrap">1 Tbsp baking powder</li>
-                    <li class="text-nowrap">6 Tbsp lard or vegetable shortening</li>
+                    <li>500 g bread flour, sifted</li>
+                    <li>500 g water (~45°C)</li>
+                    <li>1 tsp kosher salt</li>
+                    <li>1 Tbsp baking powder</li>
+                    <li>6 Tbsp lard or vegetable shortening</li>
                 </ul>
             </div>
 
@@ -136,7 +136,7 @@
         </div>
     </div>
 
-    <div class="w-8 shrink-0">
+    <div class="w-8 shrink-0 md:block hidden">
         <div class="fixed top-1/2 -translate-y-1/2 flex flex-col items-center">
             <div class="toolbar flex flex-col items-center">
                 <div><img src="img/icons/edit.svg" alt="Edit"></div>
