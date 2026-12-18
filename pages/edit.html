@@ -9,8 +9,8 @@
 
         <fieldset class="flex flex-col gap-2">
             <div class="flex gap-2 items-center">
-                <legend class="font-bold">Attribution</legend>
-                <select name="source" class="rounded bg-slate-100 border-none border-1 p-2 rounded-lg">
+                <label for="source" class="font-bold">Attribution</label>
+                <select id="source" class="rounded bg-slate-100 border-none border-1 p-2 rounded-lg">
                     <option value="adapted">Adapted from</option>
                     <option value="original">Original</option>
                 </select>
@@ -28,7 +28,7 @@
 
             <div class="flex gap-2 items-center">
                 <label for="type" class="font-bold text-sm">Type</label>
-                <select name="source" class="rounded bg-slate-100 text-sm border-none border-1 p-2 rounded-lg">
+                <select id="type" class="rounded bg-slate-100 text-sm border-none border-1 p-2 rounded-lg">
                     <option value="website">Website</option>
                     <option value="book">Book</option>
                     <option value="magazine">Magazine</option>
@@ -58,27 +58,27 @@
 
             <div class="flex gap-2 items-center flex-1">
                 <label for="cuisine" class="font-bold text-sm">Cuisine</label>
-                <input type="cuisine" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+                <input type="text" id="cuisine" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Tex-mex, Mexican">
             </div>
 
             <div class="flex gap-2 items-center flex-1">
                 <label for="course" class="font-bold text-sm">Course</label>
-                <input type="course" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+                <input type="text" id="course" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Breakfast">
             </div>
 
             <div class="flex gap-2 items-center flex-1">
-                <label for="Ingredients" class="font-bold text-sm">Ingredients</label>
-                <input type="Ingredients" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+                <label for="ingredients" class="font-bold text-sm">Ingredients</label>
+                <input type="text" id="ingredients" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Flour">
             </div>
 
             <div class="flex gap-2 items-center flex-1">
-                <label for="Equipment" class="font-bold text-sm">Equipment</label>
-                <input type="Equipment" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+                <label for="equipment" class="font-bold text-sm">Equipment</label>
+                <input type="text" id="equipment" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Cast Iron Skillet">
             </div>
 
             <div class="flex gap-2 items-center flex-1">
-                <label for="Category" class="font-bold text-sm">Category</label>
-                <input type="Category" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+                <label for="category" class="font-bold text-sm">Category</label>
+                <input type="text" id="category" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Flatbread, Burrito, Dough, Bread">
             </div>
         </fieldset>
 
