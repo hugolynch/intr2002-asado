@@ -43,7 +43,7 @@ html {
     padding: 0 4px;
     border-radius: 6px;
     text-transform: uppercase;
-    align-self: baseline;
+    /* align-self: baseline; */
     corner-shape: superellipse(1.5);
 }
 
@@ -135,6 +135,12 @@ a.external::after {
     flex-direction: column;
     align-items: center;
     gap: 4px;
+
+    .prototype {
+        background-color: #FFDBDA;
+        border: 1px solid #F77A7D;
+        
+    }
 
     li {
         display: flex;
@@ -234,15 +240,48 @@ a.external::after {
     }
 }
 
-.prototype {
-    position: relative;
 
-    &::before {
-        position: absolute;
-        content: "Click here →";
-        right: 0;
-        margin-right: calc(100% + 8px);
-        white-space: nowrap;
-        color: red;
+
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 32px;
+        height: 32px;
+        padding: 8px;
+        border: 1px solid #F2F3FB;
+        border-radius: 16px;
+        background-color: white;
+        corner-shape: superellipse(1.5);
+    }
+}
+
+.tags {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        padding: 3px 8px;
+        border: 1px solid #F2F3FB;
+        border-radius: 16px;
+        background-color: white;
+        corner-shape: superellipse(1.5);
+        gap: 4px;
+
+        &::after {
+            content: url("../img/icons/chevron-down.svg");
+        }
     }
 }
