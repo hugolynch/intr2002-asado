@@ -1,5 +1,5 @@
 // Page to load by default
-loadPage("pages/dashboard.html");
+loadPage("pages/collections.html");
 
 function loadPage(url) {
   $("#content").load(url, function () {
@@ -13,7 +13,7 @@ function loadPage(url) {
 }
 
 // Handle navigation
-$(document).on("click", " a", nav);
+$(document).on("click", "a:not(.external)", nav);
 
 function nav(event) {
   const href = $(this).attr("href") || "";

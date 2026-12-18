@@ -1,0 +1,93 @@
+<div class="px-32 py-12 flex flex-col gap-6">
+    <h1 class="text-2xl text-center">Edit Recipe</h1>
+
+    <form class="flex flex-col gap-8">
+        <div class="flex gap-2 items-center">
+            <label for="name" class="font-bold text-sm">Name</label>
+            <input type="text" id="name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Flour Tortillas">
+        </div>
+
+        <fieldset class="flex flex-col gap-2">
+            <div class="flex gap-2 items-center">
+                <legend class="font-bold">Attribution</legend>
+                <select name="source" class="rounded bg-slate-100 border-none border-1 p-2 rounded-lg">
+                    <option value="adapted">Adapted from</option>
+                    <option value="original">Original</option>
+                </select>
+            </div>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="attr-name" class="font-bold text-sm">Name</label>
+                <input type="text" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="How to Make Flour Tortillas At Home Recipe">
+            </div>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="attr-author" class="font-bold text-sm">Author</label>
+                <input type="text" id="attr-author" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Joshua Bousel">
+            </div>
+
+            <div class="flex gap-2 items-center">
+                <label for="type" class="font-bold text-sm">Type</label>
+                <select name="source" class="rounded bg-slate-100 text-sm border-none border-1 p-2 rounded-lg">
+                    <option value="website">Website</option>
+                    <option value="book">Book</option>
+                    <option value="magazine">Magazine</option>
+                </select>
+            </div>
+
+            <div class="flex flex-row gap-2 flex-1">
+                <div class="flex gap-2 items-center flex-1">
+                    <label for="url" class="font-bold text-sm">URL</label>
+                    <input type="text" id="url" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="https://www.seriouseats.com/recipes/2015/05/soft-chewy-flour-tortillas-recipe.html">
+                </div>
+                <div class="flex gap-2 items-center flex-1">
+                    <label for="url-name" class="font-bold text-sm">Website Name</label>
+                    <input type="text" id="url-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="Serious Eats">
+                </div>
+            </div>
+        </fieldset>
+
+        <div class="flex flex-col gap-2">
+            <label for="headnote" class="font-bold">Headnote</label>
+            <textarea id="headnote" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex" rows="4">In Sonora, a Northern Mexican region where wheat has been cultivated for more than 400 years, tortillas are typically made of flour rather than corn. But unlike the generally lackluster store-bought wrappers most Americans are familiar with, handmade flour tortillas are pliable, chewy, fragrant, and dotted with mahogany blisters.
+            </textarea>
+        </div>
+
+        <fieldset class="flex flex-col gap-2">
+            <legend class="font-bold">Tags</legend>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="cuisine" class="font-bold text-sm">Cuisine</label>
+                <input type="cuisine" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+            </div>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="course" class="font-bold text-sm">Course</label>
+                <input type="course" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+            </div>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="Ingredients" class="font-bold text-sm">Ingredients</label>
+                <input type="Ingredients" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+            </div>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="Equipment" class="font-bold text-sm">Equipment</label>
+                <input type="Equipment" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+            </div>
+
+            <div class="flex gap-2 items-center flex-1">
+                <label for="Category" class="font-bold text-sm">Category</label>
+                <input type="Category" id="attr-name" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex flex-1" value="">
+            </div>
+        </fieldset>
+
+        <div class="flex flex-col gap-2">
+            <label for="article" class="font-bold">Article</label>
+            <textarea id="article" class="rounded bg-slate-100 border-slate-200 border-1 p-2 rounded-lg text-sm flex" rows="6">I've spent a lot of time in Texas, and it has left me with a deep love for flour tortillas. I'm very particular about them: I don't just want the very best flour tortillas, I want the right ones for the job. In my eyes, there are two overarching categories, and which one you use depends on what they're being served with. For example, when eating the tortillas with grilled meats and seafood, I want the thin and ultra-tender ones that are so fat-laden that you can practically see through them, like oil-stained paper (for that style of tortilla, check out my recipe here). On the other hand, when eating the tortillas with melted cheese or fluffy eggs, I prefer thicker, softer, chewier ones. That's the recipe I decided to perfect on this go-round.
+            </textarea>
+        </div>
+
+        <a href="pages/flour-tortillas.html"><div class="bg-[#2E2F38] text-[#F2F3FB] button text-center">Save</div></a>
+    </form>
+</div>

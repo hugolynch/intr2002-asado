@@ -47,6 +47,11 @@ html {
     corner-shape: superellipse(1.5);
 }
 
+a.external::after {
+    margin-left: 4px;
+    content: "➚";
+}
+
 #menu a {
     border-radius: 16px 0 0 16px;
     corner-shape: superellipse(1.5);
@@ -131,7 +136,7 @@ html {
     align-items: center;
     gap: 4px;
 
-    div {
+    li {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -226,5 +231,18 @@ html {
 
     body:has(li:first-child a:not([aria-current="page"]):hover) #content::before {
         content: none;
+    }
+}
+
+.prototype {
+    position: relative;
+
+    &::before {
+        position: absolute;
+        content: "Click here →";
+        right: 0;
+        margin-right: calc(100% + 8px);
+        white-space: nowrap;
+        color: red;
     }
 }
